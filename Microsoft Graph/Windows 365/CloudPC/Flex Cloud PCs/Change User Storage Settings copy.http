@@ -1,0 +1,19 @@
+PATCH {{baseUrl}}/deviceManagement/virtualEndpoint/provisioningPolicies/8e8a545f-6168-4472-9466-9f05520a5eb3/assignments/b4621574-cef5-4e15-92b8-c7be2ed6fe46/userSettingsPersistenceDetail
+Authorization: Bearer {{access_token}}
+Content-type: application/json
+
+{
+  "storageConfiguration": {
+    "storageSizingType": "dynamic",
+    "allocatedStorageSizeCategory": "eightGB"
+  },
+  "autoCleanupDetail": {
+    "autoCleanupMode": "none",
+    "inactiveProfileRetentionDays": null
+  },
+  "snapshotConfiguration": {
+    "autoSnapshotFrequencyInDays": 12
+  }
+}
+
+

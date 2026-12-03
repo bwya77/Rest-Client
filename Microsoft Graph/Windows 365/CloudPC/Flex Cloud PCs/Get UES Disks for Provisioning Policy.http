@@ -1,0 +1,4 @@
+GET {{baseUrl}}/deviceManagement/virtualEndpoint/provisioningPolicies/8e8a545f-6168-4472-9466-9f05520a5eb3/assignments/b4621574-cef5-4e15-92b8-c7be2ed6fe46/userSettingsPersistenceDetail/retrieveUserSettingsPersistenceProfiles(configurationId='3f2ba867-dfd3-4459-a4ce-7d05a2b83332')?$top=100
+Authorization: Bearer {{access_token}}
+Content-type: application/json
+

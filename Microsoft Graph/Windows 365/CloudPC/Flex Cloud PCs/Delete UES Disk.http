@@ -1,0 +1,12 @@
+POST {{baseUrl}}/deviceManagement/virtualEndpoint/provisioningPolicies/8e8a545f-6168-4472-9466-9f05520a5eb3/assignments/b4621574-cef5-4e15-92b8-c7be2ed6fe46/userSettingsPersistenceDetail/batchCleanupUserSettingsPersistenceProfile
+Authorization: Bearer {{access_token}}
+Content-type: application/json
+
+{
+  "cloudProfileIds": [
+    "6196d702-7bc7-9fc3-0732-86590c0873c8"
+  ],
+  "configurationId": "3f2ba867-dfd3-4459-a4ce-7d05a2b83332"
+}
+
+
